@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'phxsugaring.com',
-  brand: 'Desert Rich Domains',
-  title: 'phxsugaring.com | Premium Domain for Sale | Desert Rich',
+  brand: 'phxsugaring.com',
+  title: 'phxsugaring.com | Premium Domain for Sale',
   description:
     'phxsugaring.com is available now — premium Phoenix sugaring domain for sale. Make an offer, buy via escrow, or contact our agent. Strong local SEO for natural hair removal brands.',
   url: 'https://phxsugaring.com',
@@ -28,7 +28,7 @@ export const OG_IMAGE = cfImageUrl(CF_IMAGES.heroImageId);
 
 export const ACQUISITION_MAILTO = `mailto:${SITE.email}?subject=${encodeURIComponent('phxsugaring.com Domain Acquisition Inquiry')}&body=${encodeURIComponent('Hello,\n\nI am interested in acquiring phxsugaring.com.\n\nIntended use:\nBudget range:\nPreferred path: [ ] Make Offer  [ ] Buy Now via Escrow  [ ] Speak with Agent\n\nThank you.')}`;
 
-export const OFFER_MAILTO = `mailto:${SITE.email}?subject=${encodeURIComponent('Offer for phxsugaring.com')}&body=${encodeURIComponent('Hello,\n\nI would like to make an offer for phxsugaring.com.\n\nOffer amount (USD):\nIntended use:\nTimeline:\n\nThank you.')}`;
+export const OFFER_MAILTO = 'mailto:sales@desertrich.com?subject=Offer%3A%20phxsugaring.com';
 
 export const BUY_NOW_MAILTO = `mailto:${SITE.email}?subject=${encodeURIComponent('Buy Now — phxsugaring.com via Escrow')}&body=${encodeURIComponent('Hello,\n\nI want to purchase phxsugaring.com through Escrow.com.\n\nBuyer name / entity:\nPreferred escrow email:\nTarget close date:\n\nThank you.')}`;
 
