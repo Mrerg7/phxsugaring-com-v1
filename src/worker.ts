@@ -12,18 +12,7 @@ const SECURITY_HEADERS: Record<string, string> = {
   'Cross-Origin-Opener-Policy': 'same-origin',
   'X-XSS-Protection': '0',
   'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload',
-  'Content-Security-Policy': [
-    "default-src 'self'",
-    "img-src 'self' data: https://imagedelivery.net",
-    "style-src 'self' 'unsafe-inline'",
-    "script-src 'self' 'unsafe-inline'",
-    "font-src 'self'",
-    "connect-src 'self'",
-    "base-uri 'self'",
-    "form-action 'self' mailto:",
-    "frame-ancestors 'none'",
-    'upgrade-insecure-requests',
-  ].join('; '),
+  'Content-Security-Policy': "default-src 'self'; img-src 'self' data: https://imagedelivery.net; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; manifest-src 'self'; object-src 'none'; frame-ancestors 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests",
 };
 
 function withHeaders(response: Response, extra: Record<string, string> = {}): Response {

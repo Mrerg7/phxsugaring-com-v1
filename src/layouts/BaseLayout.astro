@@ -50,7 +50,7 @@ const structuredData = {
       name: title,
       description,
       isPartOf: { '@id': `${SITE.url}/#website` },
-      about: { '@id': `${SITE.url}/#product` },
+      about: { '@id': `${SITE.url}/#thing` },
       datePublished: publishedDate,
       dateModified: modifiedDate,
       inLanguage: 'en-US',
@@ -60,21 +60,14 @@ const structuredData = {
       },
     },
     {
-      '@type': 'Product',
-      '@id': `${SITE.url}/#product`,
+      '@type': 'Thing',
+      '@id': `${SITE.url}/#thing`,
       name: 'phxsugaring.com',
       alternateName: 'phxsugaring.com Premium Domain Name',
       description:
         'Premium .com domain for professional sugaring and natural hair removal in Phoenix, Arizona. Available for acquisition with escrow-protected transfer.',
       url: SITE.url,
       image: [ogImage],
-      category: 'Premium Domain Name',
-      sku: 'phxsugaring-com',
-      mpn: 'phxsugaring.com',
-      brand: {
-        '@type': 'Brand',
-        name: 'phxsugaring.com',
-      },
       additionalProperty: [
         {
           '@type': 'PropertyValue',
@@ -92,57 +85,6 @@ const structuredData = {
           value: 'Local SEO / Beauty / Phoenix',
         },
       ],
-      offers: {
-        '@type': 'Offer',
-        url: SITE.url,
-        availability: 'https://schema.org/InStock',
-        priceCurrency: 'USD',
-        price: '0',
-        priceValidUntil: '2027-12-31',
-        itemCondition: 'https://schema.org/NewCondition',
-        priceSpecification: {
-          '@type': 'UnitPriceSpecification',
-          priceCurrency: 'USD',
-          price: '0',
-          name: 'Negotiable — contact for firm pricing',
-        },
-        hasMerchantReturnPolicy: {
-          '@type': 'MerchantReturnPolicy',
-          returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
-          applicableCountry: 'US',
-          merchantReturnDays: 0,
-          returnMethod: 'https://schema.org/ReturnByMail',
-          returnFees: 'https://schema.org/FreeReturn',
-        },
-        shippingDetails: {
-          '@type': 'OfferShippingDetails',
-          shippingRate: {
-            '@type': 'MonetaryAmount',
-            value: '0',
-            currency: 'USD',
-          },
-          shippingDestination: {
-            '@type': 'DefinedRegion',
-            addressCountry: 'US',
-          },
-          deliveryTime: {
-            '@type': 'ShippingDeliveryTime',
-            handlingTime: {
-              '@type': 'QuantitativeValue',
-              minValue: 1,
-              maxValue: 5,
-              unitCode: 'DAY',
-            },
-            transitTime: {
-              '@type': 'QuantitativeValue',
-              minValue: 0,
-              maxValue: 1,
-              unitCode: 'DAY',
-            },
-          },
-        },
-        seller: { '@id': `${SITE.url}/#organization` },
-      },
     },
     {
       '@type': 'Organization',
